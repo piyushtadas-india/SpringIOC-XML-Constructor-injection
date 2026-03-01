@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+	<!-- How to Initialize Value by Constructor -->
+
+	
+
+	<bean class="com.piyuandjava.Student">
+
+		<constructor-arg value="123" > </constructor-arg>
+		
+		<constructor-arg value="Piyush" > </constructor-arg>
+		
+		<constructor-arg value="RamNagar" > </constructor-arg>
+		
+	</bean>
+
+</beans>
